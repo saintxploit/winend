@@ -1,7 +1,7 @@
 # Satsiberau Endpoint Security Audit Tool
 
 <p align="center">
-  <img src="LOGO_SATSIBERAU.png" width="150" alt="Logo Satsiberau">
+  <img src="https://i.ibb.co.com/p63pv7R7/LOGO-SATSIBERAU.png" width="150" alt="Logo Satsiberau">
 </p>
 
 <p align="center">
