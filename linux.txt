@@ -1,0 +1,11 @@
+*Linux*
+extrac file linux.zip
+apt install <lokasi .deb>
+linepctl config apply <config.json> <config.sig>
+systemctl start linep
+
+*serial*
+sudo dmidecode -s system-serial-number
+(catat no serialnya)
+whoami
+(catat nama pcnya)
