@@ -1,0 +1,12 @@
+*windows*
+extract file windows.zip
+
+{Jalankan semua di terminal cmd / powershell dengan run as admin}
+msiexec /i gibep.msi /qn /L*V install.log
+sc queryex "gibthfhuntpoint"
+
+*serial*
+wmic bios get serialnumber
+(catat serial number)
+whoami
+(catat nama pc)
